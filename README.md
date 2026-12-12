@@ -10,8 +10,7 @@ More at [affinitoalessandro.it](https://affinitoalessandro.altervista.it).
 
 #### Things I built
 
-- **[SRE Simulator](https://github.com/tuxerrante/SRESimulator)** - AI-guided incident response training for Azure Red Hat OpenShift.  
-  [Live demo](https://play.sresimulator.osadev.cloud/game) _(temporary deployment, may be offline at any time)_.
+- **[SRE Simulator](https://github.com/tuxerrante/SRESimulator)** - AI-guided incident response training for Azure Red Hat OpenShift.
 - **[Proficiency](https://github.com/tuxerrante/proficiency)** - Go Profiling automation. Also as [GitHub Action](https://github.com/marketplace/actions/proficiency-go-api-performance)!
 - **[KappArmor](https://github.com/tuxerrante/kapparmor)** - Kubernetes security project; [here's my KCD Italy talk](https://www.youtube.com/watch?v=YCXcH-3RSlE).
 
@@ -21,4 +20,7 @@ More at [affinitoalessandro.it](https://affinitoalessandro.altervista.it).
 - 🎵 Trying to revive my musical soul with AI: [YT](https://www.youtube.com/playlist?list=PLhhAfXm0UyquYs9LMsQlrYp7lDJ57z-k_) / [SoundCloud](https://soundcloud.com/alessandro-affinito-1/sets/domino)
 </br>
 
-[![trophy](https://trophy.benkou.dev/?username=tuxerrante)](https://github.com/ryo-ma/github-profile-trophy)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tuxerrante/tuxerrante/output/github-snake-dark.svg">
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/tuxerrante/tuxerrante/output/github-snake.svg">
+</picture>
