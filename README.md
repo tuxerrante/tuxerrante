@@ -10,7 +10,7 @@ More at [affinitoalessandro.it](https://affinitoalessandro.altervista.it).
 
 #### Things I built
 
-- **[SRE Simulator](https://sre.affinitoalessandro.it/)** - AI-guided incident response training for Azure Red Hat OpenShift.
+- **[SRE Simulator](https://sre.affinitoalessandro.it/)** - AI-guided incident response training for managed Kubernetes distributions.
 - **[Proficiency](https://github.com/tuxerrante/proficiency)** - Go Profiling automation. Also as [GitHub Action](https://github.com/marketplace/actions/proficiency-go-api-performance)!
 - **[KappArmor](https://github.com/tuxerrante/kapparmor)** - Kubernetes security project; [here's my KCD Italy talk](https://www.youtube.com/watch?v=YCXcH-3RSlE).
 
